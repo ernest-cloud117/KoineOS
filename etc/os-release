@@ -1,0 +1,11 @@
+NAME="KoineOS"
+PRETTY_NAME="KoinéOS"
+ID=koine
+ID_LIKE=arch
+BUILD_ID=rolling
+ANSI_COLOR="38;2;23;147;209"
+HOME_URL="https://github.com/ernest-cloud117"
+DOCUMENTATION_URL="https://wiki.archlinux.org/"
+SUPPORT_URL="https://github.com/ernest-cloud117/KoineOS"
+BUG_REPORT_URL="https://github.com/ernest-cloud117/KoineOS/issues"
+LOGO=koineos-logo
